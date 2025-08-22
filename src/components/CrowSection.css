@@ -1,0 +1,240 @@
+/* Crow Section Styles */
+.crow-section {
+  position: relative;
+  min-height: 60vh; /* Reduced height */
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  margin-top: -1px; /* Remove any gap between sections */
+}
+
+/* Background removed - now global */
+
+/* Stars and falling stars removed - now global */
+
+/* Content Container */
+.crow-content {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 4rem;
+  align-items: center;
+  gap: 4rem;
+}
+
+/* Left Side Container */
+.left-container {
+  flex: 1;
+  max-width: 600px;
+}
+
+.content-box {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 2rem; /* Reduced from 3rem */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  animation: fadeInLeft 1s ease-out;
+}
+
+.section-title {
+  font-size: 2.5rem; /* Reduced from 3rem */
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem; /* Reduced from 1.5rem */
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.section-description {
+  font-size: 1.1rem; /* Reduced from 1.2rem */
+  line-height: 1.6; /* Reduced from 1.8 */
+  color: #ffffff;
+  margin-bottom: 1.5rem; /* Reduced from 2rem */
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.feature-list {
+  margin-bottom: 1.5rem; /* Reduced from 2.5rem */
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem; /* Reduced from 1rem */
+  padding: 0.5rem 0; /* Reduced from 0.8rem */
+}
+
+.feature-icon {
+  font-size: 1.2rem; /* Reduced from 1.5rem */
+  color: #ffffff;
+  margin-right: 0.8rem; /* Reduced from 1rem */
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.feature-text {
+  font-size: 1rem; /* Reduced from 1.1rem */
+  color: #ffffff;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.learn-more-btn {
+  background: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 0.8rem 1.8rem; /* Reduced from 1rem 2rem */
+  font-size: 1rem; /* Reduced from 1.1rem */
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.learn-more-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.6);
+}
+
+/* Right Side Crow Image */
+.right-crow {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInRight 1s ease-out 0.3s both;
+}
+
+.crow-image-container {
+  position: relative;
+  width: 600px; /* Increased from 400px */
+  height: 700px; /* Increased from 500px */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.crow-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.2));
+  animation: crowFloat 4s ease-in-out infinite;
+}
+
+.crow-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 350px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: crowGlow 3s ease-in-out infinite alternate;
+}
+
+/* Animations */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes fallingStar {
+  0% {
+    opacity: 1;
+    transform: translateY(0) translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(100vh) translateX(100px);
+  }
+}
+
+@keyframes crowFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes crowGlow {
+  0% { opacity: 0.3; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0.6; transform: translate(-50%, -50%) scale(1.1); }
+}
+
+@keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .crow-content {
+    gap: 3rem;
+    padding: 0 3rem;
+  }
+  
+  .content-box {
+    padding: 1.8rem; /* Reduced from 2.5rem */
+  }
+  
+  .section-title {
+    font-size: 2.2rem; /* Reduced from 2.5rem */
+  }
+  
+  .crow-image-container {
+    width: 500px; /* Increased from 350px */
+    height: 600px; /* Increased from 450px */
+  }
+}
+
+@media (max-width: 768px) {
+  .crow-content {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0 2rem;
+    text-align: center;
+  }
+  
+  .left-container {
+    max-width: 100%;
+  }
+  
+  .content-box {
+    padding: 1.5rem; /* Reduced from 2rem */
+  }
+  
+  .section-title {
+    font-size: 1.8rem; /* Reduced from 2rem */
+  }
+  
+  .crow-image-container {
+    width: 400px; /* Increased from 300px */
+    height: 500px; /* Increased from 400px */
+  }
+}

@@ -1,23 +1,57 @@
-import logo from './logo.svg';
 import './App.css';
+import HeroSection from './components/HeroSection';
+import CrowSection from './components/CrowSection';
+import SliderSection from './components/SliderSection';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* Global Night Sky Background */}
+      <div className="global-night-sky">
+        <div className="global-stars">
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+          <div className="global-star"></div>
+        </div>
+        <div className="global-falling-stars">
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+          <div className="global-falling-star"></div>
+        </div>
+      </div>
+      
+      <HeroSection />
+      <CrowSection />
+      <SliderSection />
     </div>
   );
 }
